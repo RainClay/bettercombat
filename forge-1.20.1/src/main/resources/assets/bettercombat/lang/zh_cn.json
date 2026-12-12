@@ -1,0 +1,20 @@
+{
+  "key.bettercombat.offhand": "副手攻击",
+  "key.bettercombat.parry": "招架（按住）",
+  "key.bettercombat.bash": "盾击",
+  "key.bettercombat.fast_equip": "快速装备",
+  "bettercombat.config.actions": "战斗动作  %s",
+  "bettercombat.config.animations": "第一人称动画  %s",
+  "bettercombat.config.damage": "副手伤害  %s",
+  "bettercombat.config.parry": "招架窗口（刻）  %s",
+  "effect.bettercombat.bleeding": "流血",
+  "effect.bettercombat.brutality": "残暴",
+  "effect.bettercombat.precision": "精准",
+  "effect.bettercombat.aetherealized": "以太化",
+  "enchantment.bettercombat.gourmand": "暴食诅咒",
+  "enchantment.bettercombat.lightning": "雷击",
+  "enchantment.bettercombat.sorcery": "巫术",
+  "enchantment.bettercombat.revitalize": "复苏",
+  "enchantment.bettercombat.webbing": "蛛网",
+  "bettercombat.subtitle": "战斗声"
+}
